@@ -4,7 +4,7 @@ figma : https://www.figma.com/file/KNyuSzFs1RheFLyQprCK7S/Project-Springfield?no
 
 Fonctionne avec Docker (ou sans).
 
-L'index de la page dans : project/www/index.php
+L'index de la page dans : "project/www/index.php".
 
 **(Avec Docker)**
 
