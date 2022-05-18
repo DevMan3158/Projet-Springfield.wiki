@@ -7,9 +7,11 @@ Fonctionne avec Docker (ou sans).
 L'index de la page dans : project/www/index.php
 
 (Avec Docker)
+
 $ ./install.sh
 
 (Sans Docker)
+
 Configuration de base : 
 
 -> $ cp -R config/img/ project/www/data/
