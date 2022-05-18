@@ -1,4 +1,4 @@
-Welcome to the Projet-Springfield wiki!
+# Welcome to the Projet-Springfield wiki!
 
 figma : https://www.figma.com/file/KNyuSzFs1RheFLyQprCK7S/Project-Springfield?node-id=0%3A1
 
@@ -12,7 +12,7 @@ $ ./install.sh
 
 **(Sans Docker)**
 
-1. Configuration de base : 
+### 1. Configuration de base : 
 
 -> $ cp -R config/img/ project/www/data/
 
@@ -22,7 +22,7 @@ $ ./install.sh
 
 Modifier les fichiers de configuration.
 
-2. Pour la base de données, il faut installer les fichiers (dans l'ordre):
+### 2. Pour la base de données, il faut installer les fichiers (dans l'ordre):
 
 -> config/0001-springfield.sql
 
