@@ -12,7 +12,7 @@ $ ./install.sh
 
 **(Sans Docker)**
 
-Configuration de base : 
+1. Configuration de base : 
 
 -> $ cp -R config/img/ project/www/data/
 
@@ -22,7 +22,7 @@ Configuration de base :
 
 Modifier les fichiers de configuration.
 
-Pour la base de données, il faut installer les fichiers (dans l'ordre):
+2. Pour la base de données, il faut installer les fichiers (dans l'ordre):
 
 -> config/0001-springfield.sql
 
