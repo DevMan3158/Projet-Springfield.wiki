@@ -11,13 +11,23 @@ $ ./install.sh
 
 (Sans Docker)
 Configuration de base : 
+
 -> $ cp -R config/img/ project/www/data/
+
 -> $ cp config/sgbd_config.php project/www/src/config/
+
 -> $ cp config/config.php project/www/src/config/
+
 Modifier les fichiers de configuration.
+
 Pour la base de données, il faut installer les fichiers (dans l'ordre):
+
 -> config/0001-springfield.sql
+
 -> config/0002-springfield.sql
+
 -> config/0003-springfield.sql
+
 -> config/0004-springfield.sql
+
 
