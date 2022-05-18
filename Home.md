@@ -6,11 +6,11 @@ Fonctionne avec Docker (ou sans).
 
 L'index de la page dans : "project/www/index.php".
 
-**(Avec Docker)**
+## **(Avec Docker)**
 
 $ ./install.sh
 
-**(Sans Docker)**
+## **(Sans Docker)**
 
 ### 1. Configuration de base : 
 
