@@ -8,6 +8,8 @@ L'index de la page dans : "project/www/index.php".
 
 Mot de passe des utilisateurs : "secret" (ne pas conserver ce mot de passe sur un serveur en ligne).
 
+Logins des utilisateurs par défaut : root, Homer, Skinner, Burns, Krusty, Szyslak, Bart, Quimby
+
 ## **(Avec Docker)**
 
 $ ./install.sh
