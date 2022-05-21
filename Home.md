@@ -12,6 +12,12 @@ Mot de passe de l'administrateur "root" du site pour les tests : "secret" (ne pa
 
 $ ./install.sh
 
+Page web : http://localhost:88/index.php
+
+PhpMyAdmin : http://localhost:8085/
+
+MailHog(email) : http://localhost:8030/
+
 ## **(Sans Docker)**
 
 ### 1. Configuration de base : 
@@ -33,5 +39,9 @@ Modifier les fichiers de configuration.
 -> config/0003-springfield.sql
 
 -> config/0004-springfield.sql
+
+-> config/0005-springfield.sql
+
+-> config/0006-springfield.sql
 
 
