@@ -6,7 +6,7 @@ Fonctionne avec Docker (ou sans).
 
 L'index de la page dans : "project/www/index.php".
 
-Mot de passe de l'administrateur "root" du site pour les tests : "secret" (ne pas conserver ce mot de passe sur un serveur en ligne).
+Mot de passe des utilisateurs : "secret" (ne pas conserver ce mot de passe sur un serveur en ligne).
 
 ## **(Avec Docker)**
 
