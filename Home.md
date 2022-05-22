@@ -16,9 +16,9 @@ $ ./install.sh
 
 Page web : http://localhost:88/index.php
 
-PhpMyAdmin : http://localhost:8085/
+PhpMyAdmin : http://localhost:8086/
 
-MailHog(email) : http://localhost:8030/
+MailHog(email) : http://localhost:8031/
 
 ## **(Sans Docker)**
 
